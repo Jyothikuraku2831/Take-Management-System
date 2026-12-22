@@ -1,116 +1,36 @@
-# Task Management System API
+# 💰 Income Expense Tracker
 
-A RESTful Task Management API built using **Node.js, Express.js, and MongoDB**. This project helps users create, view, update, delete, search, and manage tasks efficiently.
+### Developed by K. Jyothi
 
-## 🚀 Technologies Used
-
-- Node.js
-- Express.js
-- MongoDB Atlas
-- Mongoose
-- Postman
-- JavaScript
-
-## 📁 Project Structure
-
-```text
-Task-Management-System/
-│
-├── config/
-│   └── db.js
-│
-├── controllers/
-│   └── taskController.js
-│
-├── middleware/
-│   └── errorMiddleware.js
-│
-├── models/
-│   └── taskModel.js
-│
-├── routes/
-│   └── taskRoutes.js
-│
-├── .gitignore
-├── package.json
-├── package-lock.json
-└── server.js
-```
+## 📌 Project Overview
+Income Expense Tracker is a simple and user-friendly application designed to manage personal finances. It helps users record income, track expenses, and monitor their available balance.
 
 ## ✨ Features
+- Add income and expense transactions.
+- View total income.
+- Track total expenses.
+- Calculate available balance.
+- Manage daily financial transactions.
+- Simple and user-friendly interface.
 
-- Create a new task
-- Retrieve all tasks
-- Retrieve a task by ID
-- Update task details
-- Delete a task
-- Filter tasks by status
-- Filter tasks by priority
-- Search tasks by title
-- Sort tasks
-- View task statistics
-- MongoDB database integration
+## 🎯 Objective
+The main objective of this project is to help users manage their daily financial activities and maintain better control over their money.
 
-## 📋 Task Fields
+## 🛠️ Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-| Field | Description |
-|---|---|
-| title | Task title (required) |
-| description | Task description |
-| status | Pending, In Progress, Completed |
-| priority | Low, Medium, High |
-| dueDate | Task due date |
-| timestamps | Created and updated dates |
+## 🚀 Benefits
+- Easy financial tracking.
+- Better expense management.
+- Saves time.
+- Helps monitor spending habits.
 
-## ⚙️ Installation and Setup
+## 👩‍💻 Developer Details
+**Name:** K. Jyothi  
+**Department:** Artificial Intelligence and Machine Learning  
+**Project Name:** Income Expense Tracker
 
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/kakumurimounika3-sketch/Task-Management-System.git
-```
-
-**2. Navigate to the project folder**
-
-```bash
-cd Task-Management-System
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Configure environment variables**
-
-Create a `.env` file in the root folder:
-
-```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-```
-
-Replace the MongoDB connection string with your own Atlas connection string.
-
-**5. Start the server**
-
-```bash
-npm run dev
-```
-
-Server runs at:
-
-```text
-http://localhost:5000
-```
-
-## 🔗 API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Check API status |
-| POST | `/api/tasks` | Create task |
-| GET | `/api/tasks` | Get all tasks |
-| GET | `/api/tasks/:id` | Get task by ID |
-| PATCH | `/api/tasks
+## 📖 Conclusion
+Income Expense Tracker makes personal finance management simple and efficient by helping users track their income and expenses in one place.
