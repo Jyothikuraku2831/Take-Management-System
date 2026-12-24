@@ -1,36 +1,116 @@
-# 💰 Income Expense Tracker
-Live Link-https://income-expense-tracker-mofu.onrender.com
-### Developed by K. Jyothi
+# Task Management System
+Live Link-https://take-management-system.onrender.com
+A simple and efficient Task Management System developed using Node.js, Express.js, and MongoDB. This project provides REST API endpoints to manage tasks and organize daily activities.
 
-## 📌 Project Overview
-Income Expense Tracker is a simple and user-friendly application designed to manage personal finances. It helps users record income, track expenses, and monitor their available balance.
+## 🚀 Features
 
-## ✨ Features
-- Add income and expense transactions.
-- View total income.
-- Track total expenses.
-- Calculate available balance.
-- Manage daily financial transactions.
-- Simple and user-friendly interface.
-
-## 🎯 Objective
-The main objective of this project is to help users manage their daily financial activities and maintain better control over their money.
+- Create and manage tasks
+- RESTful API architecture
+- MongoDB database integration
+- Express.js backend
+- JSON request and response handling
+- Environment variable configuration
+- Cloud deployment using Render
 
 ## 🛠️ Technologies Used
-- HTML
-- CSS
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 - JavaScript
+- GitHub
+- Render
 
-## 🚀 Benefits
-- Easy financial tracking.
-- Better expense management.
-- Saves time.
-- Helps monitor spending habits.
+## 📂 Project Structure
 
-## 👩‍💻 Developer Details
-**Name:** K. Jyothi  
-**Department:** Artificial Intelligence and Machine Learning  
-**Project Name:** Income Expense Tracker
+```text
+Task-Management-System/
+│
+├── config/
+│   └── db.js
+│
+├── controllers/
+├── middleware/
+├── models/
+├── routes/
+│
+├── server.js
+├── package.json
+├── .gitignore
+└── .env
+```
 
-## 📖 Conclusion
-Income Expense Tracker makes personal finance management simple and efficient by helping users track their income and expenses in one place.
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to Project Folder
+
+```bash
+cd Task-Management-System
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root directory.
+
+```env
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+### 5. Start the Server
+
+```bash
+npm start
+```
+
+## 🌐 Live Demo
+
+**Backend Live URL:**
+
+https://take-management-system.onrender.com
+
+**API Health Check:**
+
+https://take-management-system.onrender.com/
+
+### Expected Response
+
+```json
+{
+  "message": "Task Management API is Running"
+}
+```
+
+## 📡 API Endpoint
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Check API server status |
+| Other task routes | `/api/tasks` | Task management APIs |
+
+*Refer to the routes and controllers for the complete task API functionality.*
+
+## ☁️ Deployment
+
+The backend application is deployed on Render and uses MongoDB Atlas for database management.
+
+## 👩‍💻 Author
+
+**Jyothi**
+
+## 📄 License
+
+This project is developed for educational purposes.
